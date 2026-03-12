@@ -8,6 +8,8 @@ ThreatForge runs locally and generates detailed scan logs and a threat score to 
 
 ThreatForge is not an antivirus software, it's an detection tool designed to run manually or automated alongside (works best with Defender)
 
+ThreatForge Lite: https://github.com/BloxTuan/ThreatForgeLite
+
 ## Features
 
 - Malware indicator detection
